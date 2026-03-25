@@ -32,3 +32,4 @@ for num in numbers:
 
 print(result1)
 print(result2)
+print("기능 추가됨")
